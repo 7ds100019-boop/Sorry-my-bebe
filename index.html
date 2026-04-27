@@ -1,0 +1,112 @@
+<!DOCTYPE html><html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ขอโทษคนสวย</title>  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      font-family: 'Kanit', sans-serif;
+      overflow: hidden;
+    }
+
+    /* hearts background */
+    .heart {
+      position: absolute;
+      width: 18px;
+      height: 18px;
+      background: #ff4d6d;
+      transform: rotate(45deg);
+      animation: float 7s linear infinite;
+      opacity: 0.7;
+    }
+
+    .heart::before,
+    .heart::after {
+      content: '';
+      position: absolute;
+      width: 18px;
+      height: 18px;
+      background: #ff4d6d;
+      border-radius: 50%;
+    }
+
+    .heart::before { top: -9px; left: 0; }
+    .heart::after { left: -9px; top: 0; }
+
+    @keyframes float {
+      0% { transform: translateY(100vh) rotate(45deg); opacity: 0; }
+      50% { opacity: 1; }
+      100% { transform: translateY(-10vh) rotate(45deg); opacity: 0; }
+    }
+
+    .paper {
+      background: #fff;
+      width: 90%;
+      max-width: 550px;
+      padding: 35px;
+      border-radius: 20px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+      line-height: 1.9;
+      z-index: 2;
+    }
+
+    h1 {
+      text-align: center;
+      color: #e84393;
+      margin-bottom: 25px;
+      font-size: 24px;
+    }
+
+    p {
+      color: #444;
+      font-size: 15px;
+      margin-bottom: 15px;
+    }
+
+    .signature {
+      text-align: right;
+      margin-top: 25px;
+      font-style: italic;
+      color: #777;
+    }
+  </style></head>
+<body>  <!-- floating hearts -->  <div class="heart" style="left:10%; animation-delay:0s"></div>
+  <div class="heart" style="left:25%; animation-delay:2s"></div>
+  <div class="heart" style="left:40%; animation-delay:4s"></div>
+  <div class="heart" style="left:60%; animation-delay:1s"></div>
+  <div class="heart" style="left:75%; animation-delay:3s"></div>
+  <div class="heart" style="left:90%; animation-delay:5s"></div>  <div class="paper">
+    <h1>ขอโทษคนสวย 💖</h1><p>
+  เค้ารู้ว่าตัวเองมีนิสัยแย่ ๆ หลายอย่าง ทั้งอารมณ์ร้อน พูดไม่คิด และทำให้อ้วนเสียใจอยู่บ่อย ๆ
+  เค้าไม่ได้ตั้งใจจะทำให้มันเป็นแบบนั้นเลย แต่เค้ายอมรับว่ามันคือความผิดของเค้าเอง
+</p>
+
+<p>
+  บางครั้งเค้าก็เผลอทำตัวไม่ดี ทั้งที่รู้ว่าอ้วนสำคัญกับเค้ามากแค่ไหน
+  เค้าเสียใจจริง ๆ กับทุกอย่างที่เกิดขึ้น เค้ารู้ว่าการที่ทำแบบนี้มันดูหน้าด้านหน้าทน
+  เพราะกี่รอบมันก็จบแบบเดิม แต่เค้าจะทำตัวให้ดีกว่านี้นะ จะเลิกสันดานเดิม ๆ ให้ได้
+</p>
+
+<p>
+  สุดท้ายนี้เค้ารักอ้วนนะ รักอ้วนเสมอ รักอ้วนตลอด ไม่เคยไม่รักอ้วนเลย
+  แต่วันนี้อ้วนไม่รักเค้าแล้ว เค้าก็ไม่เซ้าซี้ ไม่อะไรอีกต่อไปแล้ว
+  แต่ก็ยังอยากให้อ้วนรู้ไว้ว่าทุกอย่างที่เค้าพิมพ์มันออกมาจากใจจริง ๆ
+</p>
+
+<p>
+  ถ้าวันนึงอ้วนกลับมา เค้าจะเป็นคนที่ดีกว่านี้ให้ได้ ไม่ใช่แค่พิมพ์ แต่จะทำให้เห็นจริง ๆ
+  แต่ถ้าอ้วนเลือกที่จะไป เค้าก็จะยอมรับมัน และจะเก็บทุกอย่างไว้เป็นบทเรียนของตัวเอง
+  เค้าไม่บังคับอ้วนให้กลับมานะ แต่รถบังคับ
+</p>
+
+<div class="signature">
+  จากคนที่ยังรักอ้วนเสมอ 💌
+</div>
+
+  </div></body>
+</html>
